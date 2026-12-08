@@ -1,4 +1,4 @@
-<img width="1184" height="317" alt="Light_Banner" src="https://github.com/user-attachments/assets/11ad1ef9-16af-445d-87f3-96135025ef3a" />
+<img width="1420" height="322" alt="banner" src="https://github.com/user-attachments/assets/a294f46c-1492-408e-826f-5cb0d49f0414" />
 <div align="center">
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Eyes.png" alt="Eyes" width="25" height="25" />
   <br/>
